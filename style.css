@@ -2,65 +2,57 @@
     margin: 0px;
     padding: 0px;
 }
-
 body {
     background-color: red;
 }
-
 .container {
     background-color: white;
     width: 70%;
     height: 260vh;
     margin: 8px auto;
     padding-top: 10px;
-    
 }
-
 ul {
     background-color: black;
     width: 70%;
     margin: 0 auto;
-
 }
-
 li a {
     text-decoration: none;
     color: white;
     margin-left: 20px;
     margin-right: 20px;
     padding: 50px;
-    
     font-size: 15px;
 }
-
 li {
     display: inline-block;
 }
-
 h1 {
     text-align: center;
     padding: 20px;
     font-size: 40px;
 }
-
 p {
     text-align: center;
     padding: 5px;
     margin-left: 50px;
     margin-right: 50px;
 }
-img{
+
+img {
     width: 85%;
     margin-left: 60px;
     margin-right: 60px;
     padding: 10px;
 }
-.small{display: inline-block;
-        width: 400px;
-       
+
+.small {
+    display: inline-block;
+    width: 400px;
+
 }
-.caption{text-align:center;}
 
-
-
-
+.caption {
+    text-align: center;
+}
